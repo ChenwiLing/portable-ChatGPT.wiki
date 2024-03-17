@@ -1,5 +1,5 @@
-1.Audio/Speech Recongition
-2.Text to LLM
-3.Receive Generated-Text(to Display Text on TFT-LCD)
-4.Text-to-speech engine to generate .wav/.mp3
-5.Play .wav/mp3 to Speaker
+1. Audio/Speech Recongition
+1. Text to LLM
+1. Receive Generated-Text(to Display Text on TFT-LCD)
+1. Text-to-speech engine to generate .wav/.mp3
+1. Play .wav/mp3 to Speaker
